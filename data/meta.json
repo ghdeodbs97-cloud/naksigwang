@@ -1,22 +1,30 @@
 {
- "errors": [],
+ "errors": [
+  "tide DT_0025 20261212: RuntimeError",
+  "tide SO_0757 20261202: RuntimeError",
+  "tide SO_1248 20261213: RuntimeError",
+  "tide DT_0058 20261204: RuntimeError",
+  "tide SO_1265 20261212: RuntimeError",
+  "tide SO_0547 20261209: RuntimeError",
+  "obs IE_0060: ValueError"
+ ],
  "tide.json": {
-  "fresh": 2656,
-  "fallback": 0,
+  "fresh": 2650,
+  "fallback": 6,
   "requested": 2656,
   "unrecovered": 0,
-  "fresh_ratio": 1.0,
-  "error": 0,
-  "status": "fresh"
+  "fresh_ratio": 0.9977,
+  "error": 6,
+  "status": "merged_fallback"
  },
  "obs.json": {
-  "fresh": 55,
-  "fallback": 0,
+  "fresh": 54,
+  "fallback": 1,
   "requested": 55,
   "unrecovered": 0,
-  "fresh_ratio": 1.0,
-  "error": 0,
-  "status": "fresh"
+  "fresh_ratio": 0.9818,
+  "error": 1,
+  "status": "merged_fallback"
  },
  "wx.json": {
   "fresh": 628,
@@ -27,7 +35,7 @@
   "error": 0,
   "status": "fresh"
  },
- "generated": "2026-12-02T14:53+09:00",
- "seconds": 187,
- "error_count": 0
+ "generated": "2026-12-03T01:15+09:00",
+ "seconds": 410,
+ "error_count": 7
 }
