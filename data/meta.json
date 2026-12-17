@@ -1,16 +1,15 @@
 {
  "errors": [
   "tide SO_0565 20261231: ValueError",
-  "tide SO_1259 20261217: RuntimeError",
-  "tide.json: 신선 데이터 2654/2656 (99.9%) — 기준 90% 또는 자료 완전성 미달로 이전 파일 유지"
+  "tide.json: 신선 데이터 2655/2656 (100.0%) — 기준 90% 또는 자료 완전성 미달로 이전 파일 유지"
  ],
  "tide.json": {
-  "fresh": 2654,
-  "fallback": 1,
+  "fresh": 2655,
+  "fallback": 0,
   "requested": 2656,
   "unrecovered": 1,
-  "fresh_ratio": 0.9992,
-  "error": 2,
+  "fresh_ratio": 0.9996,
+  "error": 1,
   "status": "kept_previous_incomplete",
   "minimum_ratio": 0.9
  },
@@ -32,7 +31,7 @@
   "error": 0,
   "status": "fresh"
  },
- "generated": "2026-12-17T03:59+09:00",
- "seconds": 415,
- "error_count": 3
+ "generated": "2026-12-17T10:27+09:00",
+ "seconds": 264,
+ "error_count": 2
 }
