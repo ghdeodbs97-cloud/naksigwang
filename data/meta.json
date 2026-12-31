@@ -1,21 +1,5 @@
 {
  "errors": [
-  "tide DT_0002 20270110: RuntimeError",
-  "tide DT_0011 20270108: RuntimeError",
-  "tide SO_0567 20270114: RuntimeError",
-  "tide SO_0570 20270111: RuntimeError",
-  "tide DT_0011 20270109: RuntimeError",
-  "tide SO_0576 20270103: RuntimeError",
-  "tide SO_0577 20270102: RuntimeError",
-  "tide DT_0012 20261230: RuntimeError",
-  "tide SO_0577 20261230: RuntimeError",
-  "tide SO_0631 20270109: RuntimeError",
-  "tide SO_0699 20270111: RuntimeError",
-  "tide DT_0063 20270102: RuntimeError",
-  "tide SO_0705 20270105: RuntimeError",
-  "tide DT_0063 20270103: RuntimeError",
-  "tide DT_0064 20270113: RuntimeError",
-  "tide SO_1254 20270114: RuntimeError",
   "tide SO_0565 20261231: ValueError",
   "tide SO_0565 20270101: ValueError",
   "tide SO_0565 20270102: ValueError",
@@ -31,22 +15,15 @@
   "tide SO_0565 20270112: ValueError",
   "tide SO_0565 20270113: ValueError",
   "tide SO_0565 20270114: ValueError",
-  "tide SO_0326 20270113: RuntimeError",
-  "tide SO_1272 20270114: RuntimeError",
-  "tide SO_1277 20270110: RuntimeError",
-  "tide.json: 신선 데이터 2622/2656 (98.7%) — 기준 90% 또는 자료 완전성 미달로 이전 파일 유지",
-  "obs DT_0002 20261231: RuntimeError",
-  "obs DT_0037 20261231: RuntimeError",
-  "obs DT_0016 20261231: RuntimeError",
-  "obs DT_0062 20261231: RuntimeError"
+  "tide.json: 신선 데이터 2641/2656 (99.4%) — 기준 90% 또는 자료 완전성 미달로 이전 파일 유지"
  ],
  "tide.json": {
-  "fresh": 2622,
-  "fallback": 2,
+  "fresh": 2641,
+  "fallback": 0,
   "requested": 2656,
-  "unrecovered": 32,
-  "fresh_ratio": 0.9872,
-  "error": 34,
+  "unrecovered": 15,
+  "fresh_ratio": 0.9944,
+  "error": 15,
   "status": "kept_previous_incomplete",
   "minimum_ratio": 0.9
  },
@@ -56,7 +33,7 @@
   "requested": 55,
   "unrecovered": 0,
   "fresh_ratio": 1.0,
-  "error": 4,
+  "error": 0,
   "status": "fresh"
  },
  "wx.json": {
@@ -68,7 +45,7 @@
   "error": 0,
   "status": "fresh"
  },
- "generated": "2026-12-31T01:16+09:00",
- "seconds": 723,
- "error_count": 39
+ "generated": "2026-12-31T10:08+09:00",
+ "seconds": 241,
+ "error_count": 16
 }
