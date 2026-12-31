@@ -1,5 +1,22 @@
 {
  "errors": [
+  "tide SO_0571 20270107: RuntimeError",
+  "tide SO_0571 20270108: RuntimeError",
+  "tide DT_0003 20270109: RuntimeError",
+  "tide SO_0572 20270101: RuntimeError",
+  "tide SO_0700 20270110: RuntimeError",
+  "tide SO_0706 20270102: RuntimeError",
+  "tide SO_0706 20270104: RuntimeError",
+  "tide SO_0732 20270107: RuntimeError",
+  "tide DT_0039 20270114: RuntimeError",
+  "tide DT_0039 20270113: RuntimeError",
+  "tide DT_0903 20270102: RuntimeError",
+  "tide DT_0050 20270107: RuntimeError",
+  "tide SO_1254 20270104: RuntimeError",
+  "tide SO_0548 20270102: RuntimeError",
+  "tide SO_0539 20270103: RuntimeError",
+  "tide SO_0548 20270103: RuntimeError",
+  "tide SO_0563 20270113: RuntimeError",
   "tide SO_0565 20261231: ValueError",
   "tide SO_0565 20270101: ValueError",
   "tide SO_0565 20270102: ValueError",
@@ -15,15 +32,18 @@
   "tide SO_0565 20270112: ValueError",
   "tide SO_0565 20270113: ValueError",
   "tide SO_0565 20270114: ValueError",
-  "tide.json: 신선 데이터 2641/2656 (99.4%) — 기준 90% 또는 자료 완전성 미달로 이전 파일 유지"
+  "tide SO_0565 20270115: ValueError",
+  "tide SO_0563 20270108: RuntimeError",
+  "tide SO_1274 20270110: RuntimeError",
+  "tide.json: 신선 데이터 2621/2656 (98.7%) — 기준 90% 또는 자료 완전성 미달로 이전 파일 유지"
  ],
  "tide.json": {
-  "fresh": 2641,
+  "fresh": 2621,
   "fallback": 0,
   "requested": 2656,
-  "unrecovered": 15,
-  "fresh_ratio": 0.9944,
-  "error": 15,
+  "unrecovered": 35,
+  "fresh_ratio": 0.9868,
+  "error": 35,
   "status": "kept_previous_incomplete",
   "minimum_ratio": 0.9
  },
@@ -45,7 +65,7 @@
   "error": 0,
   "status": "fresh"
  },
- "generated": "2026-12-31T10:08+09:00",
- "seconds": 241,
- "error_count": 16
+ "generated": "2027-01-01T01:30+09:00",
+ "seconds": 601,
+ "error_count": 36
 }
