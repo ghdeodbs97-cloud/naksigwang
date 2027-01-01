@@ -1,10 +1,9 @@
 {
  "errors": [
-  "tide SO_0565 20261231: ValueError",
   "tide SO_0565 20270101: ValueError",
   "tide SO_0565 20270102: ValueError",
-  "tide SO_0565 20270104: ValueError",
   "tide SO_0565 20270103: ValueError",
+  "tide SO_0565 20270104: ValueError",
   "tide SO_0565 20270105: ValueError",
   "tide SO_0565 20270106: ValueError",
   "tide SO_0565 20270107: ValueError",
@@ -16,6 +15,7 @@
   "tide SO_0565 20270113: ValueError",
   "tide SO_0565 20270114: ValueError",
   "tide SO_0565 20270115: ValueError",
+  "tide SO_0565 20270116: ValueError",
   "tide.json: 신선 데이터 2640/2656 (99.4%) — 기준 90% 또는 자료 완전성 미달로 이전 파일 유지"
  ],
  "tide.json": {
@@ -46,7 +46,7 @@
   "error": 0,
   "status": "fresh"
  },
- "generated": "2027-01-01T10:27+09:00",
- "seconds": 313,
+ "generated": "2027-01-02T01:47+09:00",
+ "seconds": 292,
  "error_count": 17
 }
